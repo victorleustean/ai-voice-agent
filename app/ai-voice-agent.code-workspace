@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "ai-voice-agent",
+			"path": "../../../drizzle-nextjs-tutorial/ai-voice-agent"
+		},
+		{
+			"name": "types",
+			"path": "../types"
+		},
+		{
+			"name": "app",
+			"path": "."
+		},
+		{
+			"name": "constants",
+			"path": "../constants"
+		},
+		{
+			"name": "lib",
+			"path": "../lib"
+		},
+		{
+			"name": "public",
+			"path": "../public"
+		}
+	],
+	"settings": {}
+}
